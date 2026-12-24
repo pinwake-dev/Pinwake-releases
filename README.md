@@ -1,4 +1,3 @@
-[README.md](https://github.com/user-attachments/files/34631804/README.md)
 # Pinwake
 
 *Sleep. We’ll wake you there.*
@@ -54,20 +53,23 @@ If it differs, don’t install the file.
 
 ### What it does
 
-- **Places.** Tap the map, search by name, or share a place from Google Maps into Pinwake. Pick a radius from the presets or type your own. Ring when you enter the zone or when you leave it.
-- **Two kinds of signal.** An alarm has a siren, a full alarm screen and snooze. A reminder is a notification with your note or checklist and a short vibration or sound.
+- **Places.** Tap the map, search by name, or share a place from Google Maps into Pinwake. Pinwake finds a shared place by its address, never by a map centre. If it cannot work out the point, it says so and offers "Pick on map" or "Search by name". Pick a radius from the presets or type your own. Ring when you enter the zone or when you leave it.
+- **Two kinds of signal.** An alarm (clock icon) has a siren, a full alarm screen and snooze. A reminder (bell icon) is a notification with your note or checklist and a short vibration or sound. The kind is shown as an icon on every card and in the editor.
+- **Voice and music.** A reminder can be spoken aloud. Each place can be spoken, silent, or follow the general setting. During a reminder your music can get quieter, pause, or be left alone. The "Test voice" button tells you if an offline voice is installed.
+- **Map without internet.** Map areas you have already seen are shown from the phone, with a small "Offline" badge. You choose how much space they may take: 100, 250 or 500 MB.
 - **Sound and look.** Use a system sound or your own file, with or without vibration. Every place has its own icon and colour.
 - **Lists.** Saved places in the order you drag them into, and an Active list that shows the distance to each place.
-- **Widget.** A scrollable list of your places on the home screen. Start or stop a place with a tap, or open it on the map.
+- **Widget.** A scrollable list of your places on the home screen. Start or stop a place with a tap, or open it on the map. "Stop" in the notification and in the widget asks before stopping all places.
 - **Bad GPS.** One noisy reading doesn’t trigger anything, the app waits for confirmation. It also compares GPS with the network position. If they disagree by a lot (interference, spoofing), GPS is marked as suspicious, and you choose per place whether to ring anyway or stay quiet.
 - **Wi-Fi hint (optional).** The app can remember which Wi-Fi networks are around a place, as hashes, and use that when GPS is poor. Network names are never kept.
 - **Fast pass (optional).** When you move quickly, one reading inside the zone is enough. Turn it off if it rings too early.
 - **Backup.** Save your places to a file and restore them, for example on a new phone. This needs no permissions.
+- **Guide and hints.** About → Guide has 12 short topics. Settings have a short hint under each item, and the (i) button opens a "More details" window.
 - **Light and dark theme, 12 interface languages.**
 
 ### Privacy
 
-The map comes from OpenStreetMap. The internet is used for map tiles, for place search (only when you press search) and for the update check. Nothing else leaves the phone. The Privacy center in the app lists every permission and what each one is for. The policy is in [PRIVACY.md](PRIVACY.md) (Ukrainian and English).
+The map comes from OpenStreetMap. The internet is used for map tiles, for place search (only when you press search, or when a shared link has no coordinates and the place is looked up by the address from the link) and for the update check. Nothing else leaves the phone. The map cache stays on the phone and holds only areas you have viewed. The Privacy center in the app lists every permission and what each one is for. The policy is in [PRIVACY.md](PRIVACY.md) (Ukrainian and English).
 
 Permissions: location, notifications, and an optional exemption from battery limits. If you choose your own alarm sound from your music library, Android also asks for Music and audio, only to read the file name.
 
@@ -123,20 +125,23 @@ b5a3184c9ea79ed055c7594d09051e8cb475aadc45a944817c29d533580ae52e
 
 ### Що вміє
 
-- **Точки.** Торкніться карти, знайдіть за назвою або поділіться місцем із Google Maps у Pinwake. Радіус можна взяти з готових або ввести свій. Сигнал при вході в зону або при виході з неї.
-- **Два види сигналу.** Будильник — сирена, повний екран будильника й «Відкласти». Нагадування — сповіщення з вашою нотаткою чи списком і короткою вібрацією або звуком.
+- **Точки.** Торкніться карти, знайдіть за назвою або поділіться місцем із Google Maps у Pinwake. Поділене місце Pinwake знаходить за адресою, а не за центром карти. Якщо точку визначити не вдалося, він скаже про це й запропонує «Вибрати на карті» або «Шукати за назвою». Радіус можна взяти з готових або ввести свій. Сигнал при вході в зону або при виході з неї.
+- **Два види сигналу.** Будильник (іконка годинника) — сирена, повний екран будильника й «Відкласти». Нагадування (іконка дзвоника) — сповіщення з вашою нотаткою чи списком і короткою вібрацією або звуком. Вид показано іконкою на кожній картці й у редакторі.
+- **Голос і музика.** Нагадування можна озвучити. Кожну точку можна озвучувати, не озвучувати або лишити як у загальному налаштуванні. Під час нагадування музика може стати тихішою, стати на паузу або лишитися як є. Кнопка «Перевірити голос» покаже, чи є офлайн-голос.
+- **Карта без інтернету.** Уже переглянуті ділянки карти показуються з телефона з невеликою позначкою «Офлайн». Ви обираєте, скільки місця вони займають: 100, 250 або 500 МБ.
 - **Звук і вигляд.** Системна мелодія або ваш файл, з вібрацією або без. У кожної точки своя іконка й колір.
 - **Списки.** «Збережені» у порядку, який ви задали перетягуванням, і список «Активні» з відстанню до кожної точки.
-- **Віджет.** Прокручуваний список точок на головному екрані. Запустити чи зупинити точку можна дотиком, а ще відкрити її на карті.
+- **Віджет.** Прокручуваний список точок на головному екрані. Запустити чи зупинити точку можна дотиком, а ще відкрити її на карті. «Зупинити» у сповіщенні й у віджеті спершу питає, чи зупинити всі точки.
 - **Поганий GPS.** Один шумний замір нічого не запускає, застосунок чекає підтвердження. Він також порівнює GPS з позицією за мережею. Якщо вони сильно розходяться (перешкоди, підміна), GPS позначається як підозрілий, а для кожної точки ви самі вирішуєте: дзвонити все одно чи мовчати.
 - **Підказка за Wi-Fi (за бажанням).** Застосунок може запам’ятати, які Wi-Fi мережі навколо точки, у вигляді хешів, і скористатися цим, коли GPS поганий. Назв мереж він не зберігає.
 - **Швидкий прохід (за бажанням).** Коли ви рухаєтесь швидко, достатньо одного заміру всередині зони. Якщо дзвонить зарано, вимкніть.
 - **Резервна копія.** Збережіть точки у файл і відновіть їх, наприклад, на новому телефоні. Дозволи для цього не потрібні.
+- **Інструкція й підказки.** «Про застосунок» → «Інструкція» має 12 коротких розділів. У Налаштуваннях під кожним пунктом є коротка підказка, а кнопка (i) відкриває вікно «Докладніше».
 - **Світла й темна тема, 12 мов інтерфейсу.**
 
 ### Приватність
 
-Карта з OpenStreetMap. Інтернет потрібен для плиток карти, для пошуку місця (лише коли ви натискаєте «шукати») і для перевірки оновлень. Більше нічого з телефона не виходить. У застосунку є розділ «Приватність»: там про кожен дозвіл і для чого він потрібен. Політика лежить у [PRIVACY.md](PRIVACY.md) (українською й англійською).
+Карта з OpenStreetMap. Інтернет потрібен для плиток карти, для пошуку місця (лише коли ви натискаєте «шукати», або коли в посиланні, яким поділились, немає координат і місце шукається за адресою з посилання) і для перевірки оновлень. Більше нічого з телефона не виходить. Кеш карти лишається на телефоні й містить лише переглянуті ділянки. У застосунку є розділ «Приватність»: там про кожен дозвіл і для чого він потрібен. Політика лежить у [PRIVACY.md](PRIVACY.md) (українською й англійською).
 
 Дозволи: місцеположення, сповіщення і, за бажанням, виняток з обмежень батареї. Якщо вибрати власну мелодію з музики на телефоні, Android додатково запитає доступ до «Музики та аудіо», і лише щоб прочитати назву файлу.
 
